@@ -9,3 +9,5 @@ Updated 2026-10-27
 NOTE: Existing published URLs removed from the archive may continue to be available until the platform clears or redirects them; verify the published URL after deployment, and request removal from the index if needed.
 
 2026-12-18: Updated local coverage, city pages, review attribution, estimate form feedback, gallery and sitemap.
+
+2026-12-18: Added five specialized local repair pages and Spanish service overview; consolidated canonical internal links and reused cached hero image.
