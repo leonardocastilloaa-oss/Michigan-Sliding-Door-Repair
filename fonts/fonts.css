@@ -1,0 +1,55 @@
+
+
+
+@font-face {
+  font-family: 'Barlow Condensed';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: local('Barlow Condensed Bold'),
+       local('BarlowCondensed-Bold'),
+       url('BarlowCondensed-Bold.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Barlow Condensed';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: local('Barlow Condensed ExtraBold'),
+       local('BarlowCondensed-ExtraBold'),
+       url('BarlowCondensed-ExtraBold.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Barlow Condensed';
+  font-style: normal;
+  font-weight: 900;
+  font-display: swap;
+  src: local('Barlow Condensed Black'),
+       local('BarlowCondensed-Black'),
+       url('BarlowCondensed-Black.woff2') format('woff2');
+}
+
+
+
+
+@font-face {
+  font-family: 'Barlow';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: local('Barlow SemiBold'),
+       local('Barlow-SemiBold'),
+       url('Barlow-SemiBold.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Barlow';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: local('Barlow Bold'),
+       local('Barlow-Bold'),
+       url('Barlow-Bold.woff2') format('woff2');
+}
